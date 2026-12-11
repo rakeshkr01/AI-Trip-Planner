@@ -189,7 +189,7 @@
 
 //     try {
 //       const response = await fetch(
-//         "http://localhost:5000/api/ai-chat/chat/stream",
+//         "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/ai-chat/chat/stream",
 //         {
 //           method: "POST",
 //           headers: {
@@ -423,7 +423,7 @@
 //           }
 
 //           const response = await fetch(
-//             "http://localhost:5000/api/ai-chat/transcribe",
+//             "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/ai-chat/transcribe",
 //             {
 //               method: "POST",
 //               headers: {
@@ -949,7 +949,7 @@ function AiTravelBuddy() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/ai-chat/chat/stream",
+        "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/ai-chat/chat/stream",
         {
           method: "POST",
           headers: {
@@ -1183,7 +1183,7 @@ function AiTravelBuddy() {
           }
 
           const response = await fetch(
-            "http://localhost:5000/api/ai-chat/transcribe",
+            "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/ai-chat/transcribe",
             {
               method: "POST",
               headers: {

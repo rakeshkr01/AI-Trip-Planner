@@ -273,7 +273,7 @@ function SmartBudgetPlanner() {
 
       try {
         const response = await fetch(
-          "http://localhost:5000/api/hotels"
+          "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/hotels"
         );
 
         const data = await response.json();
@@ -748,7 +748,7 @@ function SmartBudgetPlanner() {
       }
 
       const response = await fetch(
-        "http://localhost:5000/api/bookings",
+        "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/bookings",
         {
           method: "POST",
 

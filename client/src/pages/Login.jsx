@@ -37,7 +37,7 @@ function Login() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:5000/api/auth/login",
+        "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/auth/login",
         {
           method: "POST",
           headers: {

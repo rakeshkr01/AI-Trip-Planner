@@ -6,7 +6,7 @@ import Navbar from "../components/Navbar";
 import "../App.css";
 import "./TripDetails.css";
 
-const API_URL = "http://localhost:5000/api/trips";
+const API_URL = "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/trips";
 
 const interestOptions = [
   "Beach",

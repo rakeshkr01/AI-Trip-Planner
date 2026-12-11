@@ -88,7 +88,7 @@ function Registration() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:5000/api/auth/send-registration-otp",
+        "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/auth/send-registration-otp",
         {
           method: "POST",
           headers: {
@@ -169,7 +169,7 @@ function Registration() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:5000/api/auth/verify-registration-otp",
+        "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/auth/verify-registration-otp",
         {
           method: "POST",
           headers: {

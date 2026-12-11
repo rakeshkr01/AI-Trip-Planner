@@ -225,7 +225,7 @@ function TripPlanner() {
       setWeatherError("");
 
       const response = await fetch(
-        "http://localhost:5000/api/ai/weather?destination=" +
+        "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/ai/weather?destination=" +
         encodeURIComponent(destination),
         {
           method: "GET",
@@ -281,14 +281,14 @@ function TripPlanner() {
       const hour = today.getHours();
 
       const crowdUrl =
-        "http://localhost:5000/api/ai/crowd?date=" +
+        "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/ai/crowd?date=" +
         encodeURIComponent(date) +
         "&hour=" +
         encodeURIComponent(hour) +
         "&placeType=tourist";
 
       const bestTimeUrl =
-        "http://localhost:5000/api/ai/crowd/best-time?date=" +
+        "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/ai/crowd/best-time?date=" +
         encodeURIComponent(date) +
         "&placeType=tourist";
 
@@ -672,7 +672,7 @@ function TripPlanner() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/trips",
+        "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/trips",
         {
           method: "POST",
           headers: {

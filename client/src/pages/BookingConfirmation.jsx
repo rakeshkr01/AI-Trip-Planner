@@ -47,7 +47,7 @@ function BookingConfirmation() {
             }
 
             const response = await fetch(
-                "http://localhost:5000/api/bookings",
+                "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/bookings",
                 {
                     method: "POST",
                     headers: {

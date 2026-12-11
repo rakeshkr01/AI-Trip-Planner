@@ -30,7 +30,7 @@
 // ];
 
 // const API_BASE_URL =
-//   "http://localhost:5000/api/map";
+//   "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/map";
 
 // const mainLocationIcon = L.divIcon({
 //   className:
@@ -3457,7 +3457,7 @@ const INDIA_BOUNDS = [
 ];
 
 const API_BASE_URL =
-  "http://localhost:5000/api/map";
+  "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/map";
 
 const mainLocationIcon = L.divIcon({
   className:
