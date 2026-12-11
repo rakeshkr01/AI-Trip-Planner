@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom";
 import destinationGuides from "../data/destinationGuides";
 import "./DestinationDiscover.css";
 
-const API_BASE_URL = "http://https://ai-trip-planner-backend-2gjp.onrender.com/api";
+const API_BASE_URL = "https://ai-trip-planner-backend-2gjp.onrender.com/api";
 const HOME_ROUTE = "/";
 
 function normalize(value = "") {

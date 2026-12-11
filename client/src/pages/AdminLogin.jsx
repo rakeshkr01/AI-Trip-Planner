@@ -29,7 +29,7 @@ function AdminLogin() {
       setLoading(true);
 
       const response = await fetch(
-        "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/admin/login",
+        "https://ai-trip-planner-backend-2gjp.onrender.com/api/admin/login",
         {
           method: "POST",
           headers: {

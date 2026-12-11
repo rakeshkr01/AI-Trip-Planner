@@ -279,7 +279,7 @@ function Explore() {
         const fetchDatasetHotels = async () => {
             try {
                 const response = await fetch(
-                    `http://https://ai-trip-planner-backend-2gjp.onrender.com/api/dataset-hotels/search?state=${encodeURIComponent(
+                    `https://ai-trip-planner-backend-2gjp.onrender.com/api/dataset-hotels/search?state=${encodeURIComponent(
                         selectedState
                     )}`
                 );

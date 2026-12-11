@@ -90,7 +90,7 @@ function AdminPanel() {
       }
 
       const response = await fetch(
-        "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/admin/dashboard",
+        "https://ai-trip-planner-backend-2gjp.onrender.com/api/admin/dashboard",
         {
           method: "GET",
           headers: {
@@ -153,7 +153,7 @@ function AdminPanel() {
       setHotelLoading(true);
 
       const response = await fetch(
-        "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/hotels"
+        "https://ai-trip-planner-backend-2gjp.onrender.com/api/hotels"
       );
 
       const data = await response.json();
@@ -188,7 +188,7 @@ function AdminPanel() {
       setBookingLoading(true);
 
       const response = await fetch(
-        "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/bookings"
+        "https://ai-trip-planner-backend-2gjp.onrender.com/api/bookings"
       );
 
       const data = await response.json();
@@ -423,8 +423,8 @@ function AdminPanel() {
 
     try {
       const url = editingBooking
-        ? `http://https://ai-trip-planner-backend-2gjp.onrender.com/api/bookings/${editingBooking._id}`
-        : "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/bookings";
+        ? `https://ai-trip-planner-backend-2gjp.onrender.com/api/bookings/${editingBooking._id}`
+        : "https://ai-trip-planner-backend-2gjp.onrender.com/api/bookings";
 
       const method = editingBooking ? "PUT" : "POST";
 
@@ -495,7 +495,7 @@ function AdminPanel() {
 
     try {
       const response = await fetch(
-        `http://https://ai-trip-planner-backend-2gjp.onrender.com/api/bookings/${booking._id}/cancel`,
+        `https://ai-trip-planner-backend-2gjp.onrender.com/api/bookings/${booking._id}/cancel`,
         {
           method: "PATCH",
           headers: {
@@ -549,7 +549,7 @@ function AdminPanel() {
 
     try {
       const response = await fetch(
-        `http://https://ai-trip-planner-backend-2gjp.onrender.com/api/bookings/${booking._id}`,
+        `https://ai-trip-planner-backend-2gjp.onrender.com/api/bookings/${booking._id}`,
         {
           method: "DELETE",
         }
@@ -715,8 +715,8 @@ function AdminPanel() {
 
     try {
       const url = editingHotel
-        ? `http://https://ai-trip-planner-backend-2gjp.onrender.com/api/hotels/${editingHotel._id}`
-        : "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/hotels";
+        ? `https://ai-trip-planner-backend-2gjp.onrender.com/api/hotels/${editingHotel._id}`
+        : "https://ai-trip-planner-backend-2gjp.onrender.com/api/hotels";
 
       const method = editingHotel ? "PUT" : "POST";
 
@@ -793,7 +793,7 @@ function AdminPanel() {
 
     try {
       const response = await fetch(
-        `http://https://ai-trip-planner-backend-2gjp.onrender.com/api/hotels/${hotel._id}`,
+        `https://ai-trip-planner-backend-2gjp.onrender.com/api/hotels/${hotel._id}`,
         {
           method: "DELETE",
         }
@@ -840,7 +840,7 @@ function AdminPanel() {
 
     try {
       const response = await fetch(
-        `http://https://ai-trip-planner-backend-2gjp.onrender.com/api/hotels/${hotel._id}/status`,
+        `https://ai-trip-planner-backend-2gjp.onrender.com/api/hotels/${hotel._id}/status`,
         {
           method: "PATCH",
           headers: {

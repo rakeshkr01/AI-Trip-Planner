@@ -4,8 +4,8 @@ import { useNavigate } from "react-router-dom";
 import NavigationBar from "../components/Navbar";
 import "./MyTrips.css";
 
-const API_URL = "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/trips";
-const BOOKINGS_API_URL = "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/bookings";
+const API_URL = "https://ai-trip-planner-backend-2gjp.onrender.com/api/trips";
+const BOOKINGS_API_URL = "https://ai-trip-planner-backend-2gjp.onrender.com/api/bookings";
 
 const destinationImages = {
   "andhra pradesh": "/images/trips/andhra-pradesh.jpg",
@@ -1371,7 +1371,7 @@ function MyTrips() {
     ) {
       try {
         const weatherUrl =
-          `http://https://ai-trip-planner-backend-2gjp.onrender.com/api/ai/weather?destination=${encodeURIComponent(
+          `https://ai-trip-planner-backend-2gjp.onrender.com/api/ai/weather?destination=${encodeURIComponent(
             place
           )}`;
 
@@ -1449,7 +1449,7 @@ function MyTrips() {
         now.getHours();
 
       const crowdUrl =
-        `http://https://ai-trip-planner-backend-2gjp.onrender.com/api/ai/crowd?date=${date}&hour=${hour}&placeType=tourist`;
+        `https://ai-trip-planner-backend-2gjp.onrender.com/api/ai/crowd?date=${date}&hour=${hour}&placeType=tourist`;
 
       const response =
         await fetch(

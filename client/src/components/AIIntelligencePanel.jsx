@@ -37,7 +37,7 @@ function AIIntelligencePanel({
       setError("");
 
       const response = await fetch(
-        `http://https://ai-trip-planner-backend-2gjp.onrender.com/api/ai/intelligence/analyze?destination=${encodeURIComponent(destination)}&date=${encodeURIComponent(date)}&hour=${Number(hour)}&placeType=${encodeURIComponent(placeType)}`,
+        `https://ai-trip-planner-backend-2gjp.onrender.com/api/ai/intelligence/analyze?destination=${encodeURIComponent(destination)}&date=${encodeURIComponent(date)}&hour=${Number(hour)}&placeType=${encodeURIComponent(placeType)}`,
         {
           headers: {
             Authorization: "Bearer " + token
@@ -80,7 +80,7 @@ function AIIntelligencePanel({
       setError("");
 
       const response = await fetch(
-        `http://https://ai-trip-planner-backend-2gjp.onrender.com/api/ai/intelligence/best-time?destination=${encodeURIComponent(destination)}&date=${encodeURIComponent(date)}&placeType=${encodeURIComponent(placeType)}`,
+        `https://ai-trip-planner-backend-2gjp.onrender.com/api/ai/intelligence/best-time?destination=${encodeURIComponent(destination)}&date=${encodeURIComponent(date)}&placeType=${encodeURIComponent(placeType)}`,
         {
           headers: {
             Authorization: "Bearer " + token
@@ -121,7 +121,7 @@ function AIIntelligencePanel({
       setError("");
 
       const response = await fetch(
-        "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/ai/intelligence/replan",
+        "https://ai-trip-planner-backend-2gjp.onrender.com/api/ai/intelligence/replan",
         {
           method: "POST",
           headers: {

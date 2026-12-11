@@ -601,7 +601,7 @@ function TravelPreparation() {
       setWeatherError("");
 
       const response = await fetch(
-        "http://https://ai-trip-planner-backend-2gjp.onrender.com/api/ai/weather?destination=" +
+        "https://ai-trip-planner-backend-2gjp.onrender.com/api/ai/weather?destination=" +
           encodeURIComponent(destination),
         {
           method: "GET",
