@@ -1,0 +1,42 @@
+
+const destinations = [
+  { state: "Andhra Pradesh", city: "Tirupati", name: "Tirumala Venkateswara Temple", category: "Religious" },
+  { state: "Arunachal Pradesh", city: "Tawang", name: "Tawang Monastery", category: "Culture" },
+  { state: "Assam", city: "Guwahati", name: "Kamakhya Temple", category: "Religious" },
+  { state: "Bihar", city: "Bodh Gaya", name: "Mahabodhi Temple", category: "Historical" },
+  { state: "Chhattisgarh", city: "Jagdalpur", name: "Chitrakote Falls", category: "Nature" },
+  { state: "Goa", city: "North Goa", name: "Baga Beach", category: "Beach" },
+  { state: "Gujarat", city: "Ahmedabad", name: "Sabarmati Ashram", category: "Historical" },
+  { state: "Haryana", city: "Kurukshetra", name: "Brahma Sarovar", category: "Religious" },
+  { state: "Himachal Pradesh", city: "Manali", name: "Solang Valley", category: "Adventure" },
+  { state: "Jharkhand", city: "Ranchi", name: "Hundru Falls", category: "Nature" },
+  { state: "Karnataka", city: "Mysuru", name: "Mysore Palace", category: "Historical" },
+  { state: "Kerala", city: "Alappuzha", name: "Alappuzha Backwaters", category: "Nature" },
+  { state: "Madhya Pradesh", city: "Khajuraho", name: "Khajuraho Temples", category: "Historical" },
+  { state: "Maharashtra", city: "Mumbai", name: "Gateway of India", category: "Historical" },
+  { state: "Manipur", city: "Bishnupur", name: "Loktak Lake", category: "Nature" },
+  { state: "Meghalaya", city: "Cherrapunji", name: "Nohkalikai Falls", category: "Nature" },
+  { state: "Mizoram", city: "Aizawl", name: "Durtlang Hills", category: "Nature" },
+  { state: "Nagaland", city: "Kohima", name: "Kohima War Cemetery", category: "Historical" },
+  { state: "Odisha", city: "Puri", name: "Jagannath Temple", category: "Religious" },
+  { state: "Punjab", city: "Amritsar", name: "Golden Temple", category: "Religious" },
+  { state: "Rajasthan", city: "Jaipur", name: "Amber Fort", category: "Historical" },
+  { state: "Sikkim", city: "Gangtok", name: "Tsomgo Lake", category: "Nature" },
+  { state: "Tamil Nadu", city: "Madurai", name: "Meenakshi Amman Temple", category: "Religious" },
+  { state: "Telangana", city: "Hyderabad", name: "Charminar", category: "Historical" },
+  { state: "Tripura", city: "Agartala", name: "Ujjayanta Palace", category: "Historical" },
+  { state: "Uttar Pradesh", city: "Agra", name: "Taj Mahal", category: "Historical" },
+  { state: "Uttarakhand", city: "Nainital", name: "Naini Lake", category: "Nature" },
+  { state: "West Bengal", city: "Kolkata", name: "Victoria Memorial", category: "Historical" },
+
+  { state: "Andaman and Nicobar Islands", city: "Swaraj Dweep", name: "Radhanagar Beach", category: "Beach" },
+  { state: "Chandigarh", city: "Chandigarh", name: "Rock Garden", category: "Culture" },
+  { state: "Dadra and Nagar Haveli and Daman and Diu", city: "Diu", name: "Diu Fort", category: "Historical" },
+  { state: "Delhi", city: "New Delhi", name: "Red Fort", category: "Historical" },
+  { state: "Jammu and Kashmir", city: "Srinagar", name: "Dal Lake", category: "Nature" },
+  { state: "Ladakh", city: "Leh", name: "Pangong Lake", category: "Nature" },
+  { state: "Lakshadweep", city: "Agatti", name: "Agatti Island", category: "Beach" },
+  { state: "Puducherry", city: "Puducherry", name: "Promenade Beach", category: "Beach" }
+];
+
+module.exports = destinations;

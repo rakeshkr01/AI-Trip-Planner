@@ -1,0 +1,161 @@
+
+.travel-alerts-panel {
+  margin-top: 16px;
+  padding: 18px;
+  border: 1px solid #dbe5f3;
+  border-radius: 18px;
+  background: #f8fbff;
+}
+
+.travel-alerts-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.travel-alerts-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #5677a5;
+  margin-bottom: 5px;
+}
+
+.travel-alerts-header h3 {
+  margin: 0;
+  font-size: 17px;
+  color: #173f72;
+  font-weight: 750;
+}
+
+.travel-alerts-count {
+  flex-shrink: 0;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: #eaf2ff;
+  color: #28578e;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.travel-alerts-list {
+  display: grid;
+  gap: 10px;
+}
+
+.travel-alert-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #dce6f3;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.travel-alert-icon {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 900;
+  color: #315b89;
+  background: #edf4ff;
+}
+
+.travel-alert-content {
+  min-width: 0;
+}
+
+.travel-alert-content > span {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #6680a2;
+}
+
+.travel-alert-content strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 14px;
+  color: #183f70;
+}
+
+.travel-alert-content p {
+  margin: 0 0 5px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #5f7188;
+}
+
+.travel-alert-content small {
+  display: block;
+  font-size: 11px;
+  line-height: 1.45;
+  font-weight: 650;
+  color: #345c86;
+}
+
+.travel-alert-danger {
+  border-color: #f0caca;
+  background: #fffafa;
+}
+
+.travel-alert-danger .travel-alert-icon {
+  color: #a83939;
+  background: #fde8e8;
+}
+
+.travel-alert-warning {
+  border-color: #efd9aa;
+  background: #fffdf7;
+}
+
+.travel-alert-warning .travel-alert-icon {
+  color: #93691b;
+  background: #fff2d2;
+}
+
+.travel-alert-attention {
+  border-color: #d6e1f0;
+  background: #fbfdff;
+}
+
+.travel-alert-good {
+  border-color: #cce5d8;
+  background: #f8fdf9;
+}
+
+.travel-alert-good .travel-alert-icon {
+  color: #28734c;
+  background: #e3f4e9;
+}
+
+@media (max-width: 640px) {
+  .travel-alerts-panel {
+    padding: 14px;
+    border-radius: 15px;
+  }
+
+  .travel-alerts-header {
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .travel-alerts-count {
+    align-self: flex-start;
+  }
+
+  .travel-alert-card {
+    padding: 12px;
+  }
+}

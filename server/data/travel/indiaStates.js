@@ -1,0 +1,53 @@
+
+const indiaStates = [
+  { name: "Andhra Pradesh", type: "state" },
+  { name: "Arunachal Pradesh", type: "state" },
+  { name: "Assam", type: "state" },
+  { name: "Bihar", type: "state" },
+  { name: "Chhattisgarh", type: "state" },
+  { name: "Goa", type: "state" },
+  { name: "Gujarat", type: "state" },
+  { name: "Haryana", type: "state" },
+  { name: "Himachal Pradesh", type: "state" },
+  { name: "Jharkhand", type: "state" },
+  { name: "Karnataka", type: "state" },
+  { name: "Kerala", type: "state" },
+  { name: "Madhya Pradesh", type: "state" },
+  { name: "Maharashtra", type: "state" },
+  { name: "Manipur", type: "state" },
+  { name: "Meghalaya", type: "state" },
+  { name: "Mizoram", type: "state" },
+  { name: "Nagaland", type: "state" },
+  { name: "Odisha", type: "state" },
+  { name: "Punjab", type: "state" },
+  { name: "Rajasthan", type: "state" },
+  { name: "Sikkim", type: "state" },
+  { name: "Tamil Nadu", type: "state" },
+  { name: "Telangana", type: "state" },
+  { name: "Tripura", type: "state" },
+  { name: "Uttar Pradesh", type: "state" },
+  { name: "Uttarakhand", type: "state" },
+  { name: "West Bengal", type: "state" }
+];
+
+const indiaUnionTerritories = [
+  { name: "Andaman and Nicobar Islands", type: "union_territory" },
+  { name: "Chandigarh", type: "union_territory" },
+  { name: "Dadra and Nagar Haveli and Daman and Diu", type: "union_territory" },
+  { name: "Delhi", type: "union_territory" },
+  { name: "Jammu and Kashmir", type: "union_territory" },
+  { name: "Ladakh", type: "union_territory" },
+  { name: "Lakshadweep", type: "union_territory" },
+  { name: "Puducherry", type: "union_territory" }
+];
+
+const indiaRegions = [
+  ...indiaStates,
+  ...indiaUnionTerritories
+];
+
+module.exports = {
+  indiaStates,
+  indiaUnionTerritories,
+  indiaRegions
+};
